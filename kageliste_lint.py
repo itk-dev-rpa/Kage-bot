@@ -21,7 +21,9 @@ KNOWN_NAMES = [
     "Martin",
     "Jesper K",
     "Daniel",
-    "Iben"
+    "Iben",
+    "Pernille",
+    "Leif"
 ]
 
 
